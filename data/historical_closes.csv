@@ -383,3 +383,6 @@ date,symbol,close,source
 2026-11-30,^GDAXI,25373.67969,yahoo_daily
 2026-11-30,^GSPC,7344.72998,yahoo_daily
 2026-11-30,^IXIC,24479.20703,yahoo_daily
+2026-12-01,^FCHI,8186.77002,yahoo_daily
+2026-12-01,^FTSE,10753.7998,yahoo_daily
+2026-12-01,^GDAXI,25542.38086,yahoo_daily
