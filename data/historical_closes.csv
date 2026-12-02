@@ -389,3 +389,9 @@ date,symbol,close,source
 2026-12-01,^GDAXI,25542.38086,yahoo_daily
 2026-12-01,^GSPC,7404.200195,yahoo_daily
 2026-12-01,^IXIC,24800.04688,yahoo_daily
+2026-12-02,^DJI,51301.35938,yahoo_daily
+2026-12-02,^FCHI,8363.740234,yahoo_daily
+2026-12-02,^FTSE,10932.86035,yahoo_daily
+2026-12-02,^GDAXI,25801.84961,yahoo_daily
+2026-12-02,^GSPC,7400.259766,yahoo_daily
+2026-12-02,^IXIC,24625.23047,yahoo_daily
