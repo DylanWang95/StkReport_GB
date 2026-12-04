@@ -401,3 +401,6 @@ date,symbol,close,source
 2026-12-03,^GDAXI,25812.67969,yahoo_daily
 2026-12-03,^GSPC,7405.040039,yahoo_daily
 2026-12-03,^IXIC,24771.16016,yahoo_daily
+2026-12-04,^FCHI,8370.030273,yahoo_daily
+2026-12-04,^FTSE,10975.83008,yahoo_daily
+2026-12-04,^GDAXI,25867.88086,yahoo_daily
