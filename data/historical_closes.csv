@@ -402,8 +402,14 @@ date,symbol,close,source
 2026-12-03,^GSPC,7405.040039,yahoo_daily
 2026-12-03,^IXIC,24771.16016,yahoo_daily
 2026-12-04,^DJI,50760.78906,yahoo_daily
-2026-12-04,^FCHI,8347.40,yahoo_daily
+2026-12-04,^FCHI,8347.4,yahoo_daily
 2026-12-04,^FTSE,10976.26,yahoo_daily
 2026-12-04,^GDAXI,25917.05,yahoo_daily
 2026-12-04,^GSPC,7297.069824,yahoo_daily
 2026-12-04,^IXIC,24186.7793,yahoo_daily
+2026-12-07,^DJI,50420.60938,yahoo_daily
+2026-12-07,^FCHI,8346.75,yahoo_daily
+2026-12-07,^FTSE,10976.92969,yahoo_daily
+2026-12-07,^GDAXI,25799.35938,yahoo_daily
+2026-12-07,^GSPC,7222.540039,yahoo_daily
+2026-12-07,^IXIC,23826.03516,yahoo_daily
