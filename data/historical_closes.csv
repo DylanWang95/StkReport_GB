@@ -434,6 +434,12 @@ date,symbol,close,source
 2026-12-11,^DJI,48993.87891,yahoo_daily
 2026-12-11,^FCHI,8230.29,euronext_official
 2026-12-11,^FTSE,10790.92,lse_official
-2026-12-11,^GDAXI,25315.60,deutsche_boerse_official
+2026-12-11,^GDAXI,25315.6,deutsche_boerse_official
 2026-12-11,^GSPC,7066.169922,yahoo_daily
 2026-12-11,^IXIC,23587.96094,yahoo_daily
+2026-12-14,^DJI,48499.55,yahoo_post_close
+2026-12-14,^FCHI,8216.08,yahoo_post_close
+2026-12-14,^FTSE,10757.71,yahoo_post_close
+2026-12-14,^GDAXI,25358.32,yahoo_post_close
+2026-12-14,^GSPC,6984.58,yahoo_post_close
+2026-12-14,^IXIC,23308.75,yahoo_post_close
