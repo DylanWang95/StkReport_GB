@@ -443,3 +443,9 @@ date,symbol,close,source
 2026-12-14,^GDAXI,25358.32,yahoo_post_close
 2026-12-14,^GSPC,6984.58,yahoo_post_close
 2026-12-14,^IXIC,23308.75,yahoo_post_close
+2026-12-15,^DJI,47713.51,yahoo_post_close
+2026-12-15,^FCHI,8124.02,yahoo_post_close
+2026-12-15,^FTSE,10604.86,yahoo_post_close
+2026-12-15,^GDAXI,25141.77,yahoo_post_close
+2026-12-15,^GSPC,6893.46,yahoo_post_close
+2026-12-15,^IXIC,23106.428,yahoo_post_close
